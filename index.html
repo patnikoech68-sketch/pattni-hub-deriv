@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATTNI HUB - Trade Without Limits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>PATTNI HUB</h1>
+                <p class="tagline">TRADE WITHOUT LIMITS</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trading">Trading</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><button class="btn-login" onclick="loginWithDeriv()">Login with Deriv</button></li>
+            </ul>
+        </div>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to PATTNI HUB</h2>
+            <p>Your premium gateway to Deriv trading platform</p>
+            <button class="btn-primary" onclick="startTrading()">Start Trading Now</button>
+        </div>
+    </section>
+
+    <section id="trading" class="trading-section">
+        <div class="container">
+            <h2>Trading Dashboard</h2>
+            <div id="trading-container">
+                <div class="loading">Initializing Deriv API...</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Premium Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Fast Trader</h3>
+                    <p>Execute trades with lightning speed</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Advanced Analysis</h3>
+                    <p>Real-time market analysis tools</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Bot Cards</h3>
+                    <p>Automated trading strategies</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Trading Engine</h3>
+                    <p>Powerful trading infrastructure</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Referral Program</h3>
+                    <p>Earn from your network</p>
+                </div>
+                <div class="feature-card">
+                    <h3>24/7 Support</h3>
+                    <p>Always here to help</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About PATTNI HUB</h2>
+            <p>PATTNI HUB is a premier third-party trading platform built on Deriv's robust infrastructure. We provide traders with advanced tools, real-time analytics, and seamless execution capabilities.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PATTNI HUB. All rights reserved.</p>
+            <p>App ID: 131529 | Domain: infinitytrades.site</p>
+        </div>
+    </footer>
+
+    <script src="deriv-api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
